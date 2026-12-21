@@ -1,0 +1,72 @@
+{
+  "sensorScriptVersion": "3",
+  "testTimings": [
+    {
+      "testId": "quality:ux:tutorial",
+      "endedAtMs": 1797868121109,
+      "outcome": "answered"
+    },
+    {
+      "testId": "storage:exists",
+      "endedAtMs": 1797868122560,
+      "outcome": "answered"
+    },
+    {
+      "testId": "storage:implemented",
+      "endedAtMs": 1797868122578,
+      "outcome": "answered"
+    },
+    {
+      "testId": "quality:ux:representative-playable",
+      "endedAtMs": 1797868122863,
+      "outcome": "answered"
+    },
+    {
+      "testId": "category:sensitive",
+      "endedAtMs": 1797868122883,
+      "outcome": "answered"
+    },
+    {
+      "testId": "ad:rewarded:implemented",
+      "endedAtMs": 1797868122914,
+      "outcome": "answered"
+    },
+    {
+      "testId": "auth:implemented",
+      "endedAtMs": 1797868122932,
+      "outcome": "answered"
+    },
+    {
+      "testId": "quality:audio:exists",
+      "endedAtMs": 1797868122954,
+      "outcome": "answered"
+    },
+    {
+      "testId": "ad:interstitial:implemented",
+      "endedAtMs": 1797868123003,
+      "outcome": "answered"
+    }
+  ],
+  "complete": false,
+  "passed": false,
+  "pendingTestIds": [
+    "launch:game:ready",
+    "quality:audio:mute",
+    "launch:sdk:version",
+    "launch:size",
+    "systemEvents:pause:prepare",
+    "systemEvents:pause:signal",
+    "systemEvents:pause:check",
+    "ad:interstitial:success:call",
+    "systemEvents:mute:prepare",
+    "systemEvents:mute:signal",
+    "systemEvents:mute:check",
+    "storage:save:write",
+    "scale:bars",
+    "scale:overlap",
+    "scale:clipping",
+    "scale:controls"
+  ],
+  "issues": [],
+  "automationIssues": []
+}

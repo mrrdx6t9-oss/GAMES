@@ -1,0 +1,12 @@
+✔ rotation preserves ports and wraps at four turns (0.688757ms)
+✔ every deterministic puzzle starts unsolved and its solution powers every tile without leaks (8.884207ms)
+✔ hints never rotate a fixed tile and reach a win in bounded moves (4.324816ms)
+✔ dual-current boards include distinct sources and target colors (0.224849ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 129.326872

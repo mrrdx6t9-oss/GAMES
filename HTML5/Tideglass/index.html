@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101f25">
+<title>Tideglass: Beacon Works</title>
+<script src="https://bridge.playgama.com/v2/stable/playgama-bridge.js"></script>
+<script>
+(async()=>{
+ let sdk=null;try{if(window.bridge){await bridge.initialize();sdk=bridge}}catch(e){}
+ window.tideBridge=sdk;
+ if(sdk)sdk.setGameLoadingProgress(10);
+ const {start}=await import('./game.mjs');
+ await start(sdk);
+})().catch(e=>{console.error(e); document.body.textContent='Could not load Tideglass. Please reload to try again.'});
+</script>
+</head>
+<body></body>
+</html>

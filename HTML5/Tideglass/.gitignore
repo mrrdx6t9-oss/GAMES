@@ -1,0 +1,6 @@
+dist/
+*.zip
+promo/play-*.png
+qa/*.png
+qa/harness-tree.json
+__pycache__/

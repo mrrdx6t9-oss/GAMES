@@ -1,0 +1,12 @@
+Opening geometry OK
+First solve OK
+Second solve OK
+PASS: 6x6 board at 320x568, final beacon completion, atlas replay.
+PASS: SDK startup, one batched save read, rotation, undo, hints/restart, platform pause, audio mute, completion, interstitial closed/failed, level progress, reload.
+PASS: 320x568, touch=True, tile=92.0px, no viewport overflow.
+PASS: 390x844, touch=True, tile=112.7px, no viewport overflow.
+PASS: 844x390, touch=True, tile=82.0px, no viewport overflow.
+PASS: 800x800, touch=False, tile=184.3px, no viewport overflow.
+PASS: 1920x1080, touch=False, tile=224.7px, no viewport overflow.
+PASS: 1080x1920, touch=True, tile=269.3px, no viewport overflow.
+PASS: no uncaught page errors.

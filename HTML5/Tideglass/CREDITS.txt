@@ -1,0 +1,6 @@
+Tideglass: Beacon Works
+Original game design, source, puzzle logic, hand-built tile artwork and UI created for Ritam Bag.
+Observatory scene generated for this game using Magnific (free use; 21 December 2026), resized and encoded as WebP.
+Fonts: Fraunces and DM Sans, SIL Open Font License 1.1; full license texts accompany each font.
+Sound: original score and sound cues rendered offline with FluidSynth and TimGM6mb instrument samples.
+TimGM6mb sample bank by Tim Brechbill (2004) and David Bolton (2010), GPL-2. Audio files are provided under GPL-2; accompanying notices and license in assets. The score/render instructions are in the source repository (qa/render_audio.py). FluidSynth is used only offline and is not included in the game itself. No synthesizer is built into the game.
