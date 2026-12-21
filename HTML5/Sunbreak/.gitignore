@@ -1,0 +1,8 @@
+node_modules/
+dist/
+standalone/
+art/bake.js
+promo/
+Sunbreak.html
+*.zip
+__pycache__/

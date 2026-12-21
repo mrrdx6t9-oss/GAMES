@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Sunbreak</title><style>body{margin:0;background:#111823;color:white;overflow:hidden}canvas{width:100vw;height:100vh;display:block}#load{position:fixed;inset:0;display:grid;place-content:center;font:bold 20px system-ui;background:#111823;color:#daff3f}</style></head><body><script>
+(async()=>{
+ window.staticBase='public/';const pg=false;
+ if(pg){
+  try{await bridge.initialize();window.sdk=bridge;bridge.setGameLoadingProgress(3)}catch(e){console.warn('Bridge unavailable')}
+ }
+ document.body.innerHTML='<div id="load">SUNBREAK</div><canvas id="game"></canvas><main id="app"></main>';
+ let css=document.createElement('link');css.rel='stylesheet';css.href='public/ui.css';document.head.append(css);
+ let script=document.createElement('script');script.src='game.js';document.body.append(script)
+})()
+</script></body></html>
