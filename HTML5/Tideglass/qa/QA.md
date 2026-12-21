@@ -1,6 +1,8 @@
 # Tideglass — QA handoff, 21 December 2026
 
-Status: internally tested release candidate; pending Playgama upload certification and publication approval. No archive upload, application creation, or publication was performed.
+Status: internally tested release candidate; pending Playgama upload certification and publication approval. No Playgama archive upload, application creation, or publication was performed. The packaged archive is available in the repository.
+
+Package: `tideglass-1.0.0.zip`, 489531 bytes. ZIP integrity check passed. SHA-256: `cdf9683e70228c6a125222cb9411a8d79a66986443b3bbfb03022d470fc322af`.
 
 ## Verified
 

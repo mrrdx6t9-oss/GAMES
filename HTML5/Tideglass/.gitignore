@@ -1,5 +1,6 @@
 dist/
 *.zip
+!tideglass-1.0.0.zip
 promo/play-*.png
 qa/*.png
 qa/harness-tree.json

@@ -13,7 +13,7 @@ No framework, package install, backend, or external resources other than the off
 python3 -m http.server 8765 --bind 127.0.0.1 --directory dist
 ```
 
-Open http://127.0.0.1:8765/ in a browser. The Bridge initializes on its mock platform when opened outside a portal. If the SDK is unavailable the game is playable but does not save persistently or request ads. Persistent storage inside the Playgama build is exclusively via Bridge storage. The generated archive `tideglass-1.0.0.zip` contains `index.html` and `playgama-bridge-config.json` at root.
+Open http://127.0.0.1:8765/ in a browser. The Bridge initializes on its mock platform when opened outside a portal. If the SDK is unavailable the game is playable but does not save persistently or request ads. Persistent storage inside the Playgama build is exclusively via Bridge storage. The [ready-built archive](tideglass-1.0.0.zip) (also reproducible using the command above) contains `index.html` and `playgama-bridge-config.json` at root.
 
 ## Controls and progress
 
