@@ -1,0 +1,6 @@
+Desktop: SDK startup/read/ready, real first rescue, user and host pause/audio, full wave, performance/progression, save, ad fail/resume, reload passed.
+Layout and tap/click 360x640: PASS
+Layout and tap/click 320x568: PASS
+Layout and tap/click 800x800: PASS
+Layout and tap/click 740x360: PASS
+Layout and tap/click 1920x1080: PASS

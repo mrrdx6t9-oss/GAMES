@@ -1,0 +1,6 @@
+Lanternleaf: Moth Garden v1.0.0 — original HTML5 game created for Ritam.
+Original mechanics, procedural botanical artwork, custom moth and bloom illustrations, UI, typography arrangement, and original score composition made for this title.
+Art assets are Canvas 2D drawing code in scene.mjs; no stock image, third-party game IP, loaded external art, or generated mockup.
+Fonts: Cormorant Garamond and Manrope, SIL Open Font License 1.1; license notices included beside font files.
+Audio: original arrangement rendered offline using FluidSynth and TimGM6mb soundfont, compressed MP3. Offline render recipe and soundfont attribution/licenses in source qa directory; no soundfont or synthesizer shipped in game.
+Playgama Bridge SDK: Playgama's official hosted SDK; used in compliance with platform integration docs. All other runtime resources packaged locally.

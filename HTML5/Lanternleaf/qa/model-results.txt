@@ -1,0 +1,17 @@
+Representative full campaign seconds: 318.7 rescued: 154 score: 30020
+✔ first moth is rescued by the starter bloom within five seconds (2.963826ms)
+✔ plant, retune and upgrade enforce cost and color, without negative nectar (0.662624ms)
+✔ wrong color or empty lane does not catch and missed moth reduces integrity (3.822701ms)
+✔ pause is owner-controlled: no time changes outside play (0.24059ms)
+✔ forecast is ordered and non-mutating (0.330772ms)
+✔ six-wave campaign is winnable, active duration in target, and checkpoint resumes safely (27.510966ms)
+✔ checkpoint normalizes malformed state and cannot unlock impossible wave (0.130941ms)
+✔ defeat locks wave and end state prevents double scoring (0.941963ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 279.240463

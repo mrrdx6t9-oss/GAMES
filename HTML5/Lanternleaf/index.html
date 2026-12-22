@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111e26"><title>Lanternleaf: Moth Garden</title>
+<script src="https://bridge.playgama.com/v2/stable/playgama-bridge.js"></script>
+<script>
+(async()=>{
+ let sdk=null;
+ if(window.bridge){try{bridge.gameVersion='1.0.0';await bridge.initialize();sdk=bridge}catch{}}
+ if(sdk)sdk.setGameLoadingProgress(8);
+ const {boot}=await import('./game.mjs');
+ await boot(sdk);
+})().catch(err=>{console.error(err);document.body.textContent='Lanternleaf could not load. Please reload.'});
+</script></head><body></body></html>
