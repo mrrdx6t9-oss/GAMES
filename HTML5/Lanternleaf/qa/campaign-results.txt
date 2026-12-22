@@ -1,0 +1,7 @@
+Wave 1: 53.8s, Lanterns aglow, score 1220
+Wave 2: 53.3s, Lanterns aglow, score 4820
+Wave 3: 53.2s, Lanterns aglow, score 9220
+Wave 4: 51.2s, Lanterns aglow, score 14820
+Wave 5: 54.9s, Lanterns aglow, score 21620
+Wave 6: 53.8s, A garden of light, score 30020
+FULL UI CAMPAIGN PASS: 320.2 seconds of real-time browser wave play; final restart verified.

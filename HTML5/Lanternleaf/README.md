@@ -18,3 +18,5 @@ Run `node --test tests/model.test.mjs`; for real UI regression install Python Pl
 
 ## Handoff
 Source, tests, packaged assets and reproducible archive recipe supplied. Platform qualification is separate from catalog moderation. Do not re-publish existing titles or change live catalog entries without authorization.
+
+Full real-time browser campaign: [320.2-second successful run and final restart](qa/campaign-results.txt). Run `python tests/campaign_browser.py` with the same local server and CHROME/GAME_URL settings. Qualification is blocked by the platform's automated archive check despite both uploads unpacking successfully; see QA. Existing application ID: cmxyvmq6k0akuml0hix88ui6b.
