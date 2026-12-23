@@ -1,0 +1,28 @@
+/workspace/scratch/7ddd8579c313/GAMES/HTML5/ParcelAndPine/dist  (plain JS, 18 files, 1.5 MB)
+
+ok    1.3.2  index.html is at the root
+ok    1.3.2  every file and folder name is Latin
+ok    1.3.1  1.5 MB unpacked, under the 300 MB limit
+ok    1.1.1  Playgama Bridge is in the build
+             playgama-bridge.js
+ok    1.1.1  playgama-bridge.js reads as Bridge 2.5.3
+warn  1.2.5  5 outside address(es) in the code: nothing may load from outside but the Bridge (a URL in a licence comment is fine)
+             github.com  (CREDITS.txt, assets/body-license.txt)
+             www.npmjs.com  (CREDITS.txt)
+             scripts.sil.org  (assets/body-license.txt, assets/title-license.txt)
+             fsf.org  (playgama-bridge-GPL-3.txt, playgama-bridge-LICENSE.txt)
+             www.gnu.org  (playgama-bridge-GPL-3.txt)
+ok    1.2.4  no external analytics
+ok      SDK  sends game_ready
+ok    3.3.4  listens to the pause state
+ok    3.3.4  follows the audio state
+ok    3.2.1  saves through Bridge storage
+ok    2.1.2  shows interstitial ads
+ok    3.4.2  reads platform.language
+
+Only playing the game shows the rest: ads at natural pauses and never under the finger (2.1.3-2.1.5), rewards only
+for a watched ad (2.2.5), saves surviving a reload, a rotation and an ad (3.2.3), layout and fonts at every size and a
+square window, no page scrollbar (1.6), touch, long press and mobile full screen (1.4), desktop controls without Esc
+(1.5), real sound, a mute button and silence when hidden (3.3), a full play-through, rotation, resizing and tab
+switching (1.7).
+Serve the build and open get_local_game_qa_tool_link: the QA Tool runs it in the Bridge harness.

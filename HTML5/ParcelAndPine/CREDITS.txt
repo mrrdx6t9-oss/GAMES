@@ -1,0 +1,5 @@
+Parcel and Pine: Lost Property — original game for Ritam, 2026.
+All visual game objects, scenes, UI design, mechanics and music composition were created for this title. Canvas rendering code generates the illustrations; no external art, existing game IP, or generated mockups.
+Fonts: Manrope, Cormorant Garamond, SIL Open Font License 1.1, bundled notices.
+Music and sound: original arrangements rendered offline with FluidSynth and TimGM6mb instruments; offline recipe and source credits in qa/. No synthesizer or soundfont shipped.
+Playgama official unmodified @playgama/bridge 2.5.3 browser bundle: LGPL-3.0-or-later, accompanying license and GPL-3 terms. It is a separately loaded replaceable file; upstream corresponding source https://github.com/Playgama/bridge/tree/07d0b0703ac658e749d7516368c1df3456595bc9 ; official package https://www.npmjs.com/package/@playgama/bridge/v/2.5.3.

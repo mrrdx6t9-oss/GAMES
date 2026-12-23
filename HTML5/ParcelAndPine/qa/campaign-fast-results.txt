@@ -1,0 +1,8 @@
+Stop 1: 6 real clicks, 1.2s, score 750
+Stop 2: 8 real clicks, 1.8s, score 1750
+Stop 3: 10 real clicks, 1.2s, score 3000
+Stop 4: 11 real clicks, 1.4s, score 4375
+Stop 5: 12 real clicks, 1.5s, score 5875
+Stop 6: 13 real clicks, 1.5s, score 7500
+Stop 7: 14 real clicks, 1.3s, score 9250
+CAMPAIGN PASS: 74 real claim clicks, 7 stops, 3 ad breaks (close and failure), restart; active browser test elapsed 9.8s; paced=False.

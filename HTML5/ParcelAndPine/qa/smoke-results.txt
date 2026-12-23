@@ -1,0 +1,6 @@
+1280x800: ready, first claim, hint, user/host pause, audio and responsive input PASS
+360x640: ready, first claim, hint, user/host pause, audio and responsive input PASS
+320x568: ready, first claim, hint, user/host pause, audio and responsive input PASS
+740x360: ready, first claim, hint, user/host pause, audio and responsive input PASS
+800x800: ready, first claim, hint, user/host pause, audio and responsive input PASS
+1920x1080: ready, first claim, hint, user/host pause, audio and responsive input PASS

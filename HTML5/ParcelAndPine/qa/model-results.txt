@@ -1,0 +1,13 @@
+✔ seven rooms and 74 claims with unique item/color, finite positions, progressive clutter (94.708626ms)
+✔ first room targets have unique silhouettes, three active claims (0.523512ms)
+✔ invalid checkpoint sanitizes and excludes wrong objects (0.274155ms)
+✔ hint reveals a live claim without scoring and full campaign finishes (1.027616ms)
+✔ cannot advance before collecting every target or after finish (0.264ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 267.347668

@@ -1,0 +1,1 @@
+Checkpoint restored, orientation rotation touch, mobile help, user restart, desktop keyboard navigation and collect PASS
