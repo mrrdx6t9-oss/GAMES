@@ -1,0 +1,4 @@
+Kite Current: Wind Relay — original 2026 studio game.
+All flight rules, route layouts, kite illustrations, scenery, UI and render code are original to this title. Art is drawn with Canvas 2D and CSS, not copied from other games or asset packs. System fonts only.
+Audio: omitted in this development version. Sound asset generation is blocked pending the Sound plugin; no generated music, placeholders or unlicensed tracks are included. Do not upload until original compressed background music and matching action/UI SFX are implemented and checked.
+SDK: official unmodified @playgama/bridge 2.5.3 browser bundle, LGPL-3.0-or-later. Accompanying license and GPL-3 terms; loaded as a separate replaceable file. Corresponding source: https://github.com/Playgama/bridge/tree/07d0b0703ac658e749d7516368c1df3456595bc9 ; package https://www.npmjs.com/package/@playgama/bridge/v/2.5.3.

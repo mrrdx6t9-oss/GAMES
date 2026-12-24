@@ -1,0 +1,8 @@
+Route 1: all 15 hoops, score 2700, wall 54.88s (model 54.57s)
+Route 2: all 15 hoops, score 2700, wall 55.08s (model 54.71s)
+Route 3: all 15 hoops, score 2700, wall 55.26s (model 54.85s)
+Route 4: all 15 hoops, score 2700, wall 55.30s (model 54.99s)
+Route 5: all 15 hoops, score 2700, wall 55.41s (model 55.13s)
+Route 6: all 15 hoops, score 16200, wall 55.61s (model 55.27s)
+Campaign actual browser wall flight time 331.53s; 10 performance samples; average sample FPS 58.7; minimum sample FPS 56.6
+Full route campaign, close/fail ad transitions, completed checkpoint reload, fresh relay restart, bounded telemetry PASS

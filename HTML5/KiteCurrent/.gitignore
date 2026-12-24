@@ -1,0 +1,4 @@
+dist/
+*.zip
+promo/*.png
+__pycache__/

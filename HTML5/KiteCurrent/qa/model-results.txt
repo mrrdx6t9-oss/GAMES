@@ -1,0 +1,15 @@
+✔ six deterministic routes, valid time and positions, 5–7 minute campaign (4.125205ms)
+✔ all six safe paths can complete at actual fixed simulation step (18.363212ms)
+✔ all gold choices are attainable and worth additional points (10.677986ms)
+✔ bad inputs can miss and lose; no automatic advance or punitive lock (3.045882ms)
+✔ meaningful checkpoint restores next route, final and retry records (8.090659ms)
+✔ wind and boundaries keep kite in legal range even with input extremes (2.369588ms)
+✔ stationary input cannot finish the relay without playing (4.306671ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 219.390692

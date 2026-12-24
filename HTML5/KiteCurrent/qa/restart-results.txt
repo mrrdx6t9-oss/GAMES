@@ -1,0 +1,1 @@
+Completed-session checkpoint restored; explicit new relay resets to route 1, first real hoop passed.

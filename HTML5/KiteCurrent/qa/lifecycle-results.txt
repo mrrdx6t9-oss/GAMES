@@ -1,0 +1,2 @@
+Actual touch drag, 550ms long press/no text selection, pause, injected hidden-state freeze, Bridge mock mute persistence PASS.
+Platform-muted startup and reload control state PASS (no audio clips in WIP).

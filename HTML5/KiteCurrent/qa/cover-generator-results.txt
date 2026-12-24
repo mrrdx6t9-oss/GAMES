@@ -1,0 +1,3 @@
+promo/required-covers/cover-square.png  800x800  cover "square", format "png", contentSize 355387
+promo/required-covers/cover-portrait.png  1080x1920  cover "portrait", format "png", contentSize 1050184
+promo/required-covers/cover-landscape.png  1920x1080  cover "landscape", format "png", contentSize 661849

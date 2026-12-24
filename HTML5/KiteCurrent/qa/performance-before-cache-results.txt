@@ -1,0 +1,3 @@
+Earlier v0.9.0 test, software rendering and concurrent runs; not a controlled benchmark.
+360x640 DPR 3: 9 real hoops; 720000 backing pixels; 30s visible gameplay sample avg FPS 38.21, p10 FPS 29.94, p95 frame 50.1ms, frames >100ms 8
+1920x1080 DPR 2: 9 real hoops; 2801202 backing pixels; 30s visible gameplay sample avg FPS 13.18, p10 FPS 9.99, p95 frame 116.8ms, frames >100ms 47
