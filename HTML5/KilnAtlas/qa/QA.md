@@ -13,7 +13,7 @@
 
 ## Pacing and design
 
-Six escalating commissions across 3×3, 4×4 and 5×5 mosaics; 56 reference solution moves. Aim for ~5–7 minutes voluntary play, immediate first action, matched motif feedback, optional undo/trace and completion rewards/checkpoints. No forced timeout, idle gate, or artificial ad time. Fast QA is mechanical, not human pacing. Deliberate paced campaign check was started on 26 Dec; record its outcome separately if finished. Real human average and return retention not yet available.
+Six escalating commissions across 3×3, 4×4 and 5×5 mosaics; 56 reference solution moves. Aim for ~5–7 minutes voluntary play, immediate first action, matched motif feedback, optional undo/trace and completion rewards/checkpoints. No forced timeout, idle gate, or artificial ad time. Fast QA is mechanical, not human pacing. [Deliberate paced campaign](campaign-paced-results.txt) completed on 26 Dec: 117.87s aggregate active puzzle windows, 56 real UI turns with 2.2s deliberate think time between subsequent turns; exact solutions, mock close/failure ads, save/reload/restart and 3 bounded visible-active performance samples at 59.8 FPS mean (minimum window mean 59.6). This is a software-rendered Chromium QA run with scripted known solution, not human playtime. A full 5–7-minute representative human session remains unverified. Real human average and return retention not yet available.
 
 ## Numbered checklist disposition
 
