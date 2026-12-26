@@ -1,0 +1,6 @@
+1280x800 DPR 1: first input <5s, layout, press, undo, trace, help, user/host pause, mute-state reload PASS
+320x568 DPR 2: first input <5s, layout, press, undo, trace, help, user/host pause, mute-state reload PASS
+360x640 DPR 3: first input <5s, layout, press, undo, trace, help, user/host pause, mute-state reload PASS
+740x360 DPR 1: first input <5s, layout, press, undo, trace, help, user/host pause, mute-state reload PASS
+800x800 DPR 1: first input <5s, layout, press, undo, trace, help, user/host pause, mute-state reload PASS
+1920x1080 DPR 2: first input <5s, layout, press, undo, trace, help, user/host pause, mute-state reload PASS

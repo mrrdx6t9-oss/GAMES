@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#191925">
+<title>Kiln Atlas: Mosaic Press</title>
+<script src="playgama-bridge.js"></script>
+<script>
+(async()=>{
+ let sdk=null;
+ if(window.bridge){
+  try{bridge.gameVersion='0.9.0';await bridge.initialize();sdk=bridge;}
+  catch(e){console.warn('Bridge initialization failed; standalone preview only',e);}
+ }
+ sdk?.setGameLoadingProgress(10);
+ await (await import('./game.mjs')).boot(sdk);
+})().catch(e=>{console.error(e);document.body.textContent='Could not open the workshop. Please reload.'})
+</script>
+</head><body></body></html>

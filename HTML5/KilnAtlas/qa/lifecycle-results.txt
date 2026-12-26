@@ -1,0 +1,1 @@
+Long press, touch, full target inspect/close, hidden freeze/resume, rotation preserves board, restart, keyboard-only first commission, platform mute startup/reload PASS. Actual audio absent.

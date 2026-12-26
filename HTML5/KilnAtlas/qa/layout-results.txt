@@ -1,0 +1,4 @@
+320x568: all six commissions, correct pin count, full blueprint dialog and real first move PASS
+740x360: all six commissions, correct pin count, full blueprint dialog and real first move PASS
+800x800: all six commissions, correct pin count, full blueprint dialog and real first move PASS
+1080x1920: all six commissions, correct pin count, full blueprint dialog and real first move PASS

@@ -1,0 +1,3 @@
+kiln-atlas-square 800 800 96847
+kiln-atlas-portrait 1080 1920 120532
+kiln-atlas-landscape 1920 1080 147952

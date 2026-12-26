@@ -1,0 +1,7 @@
+Commission 1: 4 valid quarter-turns, exact blueprint restored. Flight-free puzzle wall 0.48s.
+Commission 2: 6 valid quarter-turns, exact blueprint restored. Flight-free puzzle wall 0.64s.
+Commission 3: 8 valid quarter-turns, exact blueprint restored. Flight-free puzzle wall 0.90s.
+Commission 4: 10 valid quarter-turns, exact blueprint restored. Flight-free puzzle wall 1.03s.
+Commission 5: 12 valid quarter-turns, exact blueprint restored. Flight-free puzzle wall 1.53s.
+Commission 6: 16 valid quarter-turns, exact blueprint restored. Flight-free puzzle wall 1.80s.
+Full 6-commission real-input campaign: 6.38s across active order windows excluding ads/results; all restored, pause/ad closed&failed, save/reload/restart, bounded telemetry PASS.
