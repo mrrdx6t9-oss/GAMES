@@ -5,7 +5,7 @@
 (async()=>{
   let sdk=null;
   if(window.bridge) {
-    try { bridge.gameVersion='0.9.1'; await bridge.initialize(); sdk=bridge; }
+    try { bridge.gameVersion='1.0.0'; await bridge.initialize(); sdk=bridge; }
     catch(error) { console.warn('Bridge unavailable in standalone preview', error); }
   }
   sdk?.setGameLoadingProgress(10);

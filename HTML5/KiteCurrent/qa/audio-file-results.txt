@@ -1,0 +1,18 @@
+complete.mp3 2.142041
+[Parsed_volumedetect_0 @ 0x7ff284003140] mean_volume: -19.7 dB
+[Parsed_volumedetect_0 @ 0x7ff284003140] max_volume: -3.6 dB
+gold.mp3 0.940408
+[Parsed_volumedetect_0 @ 0x7f9554003140] mean_volume: -18.2 dB
+[Parsed_volumedetect_0 @ 0x7f9554003140] max_volume: -4.0 dB
+miss.mp3 0.653061
+[Parsed_volumedetect_0 @ 0x7f47c0003140] mean_volume: -23.8 dB
+[Parsed_volumedetect_0 @ 0x7f47c0003140] max_volume: -4.2 dB
+music.mp3 27.088980
+[Parsed_volumedetect_0 @ 0x7f1868003140] mean_volume: -17.5 dB
+[Parsed_volumedetect_0 @ 0x7f1868003140] max_volume: -4.1 dB
+pass.mp3 0.705306
+[Parsed_volumedetect_0 @ 0x7f2dbc003140] mean_volume: -17.1 dB
+[Parsed_volumedetect_0 @ 0x7f2dbc003140] max_volume: -4.8 dB
+ui.mp3 0.391837
+[Parsed_volumedetect_0 @ 0x7fc884003140] mean_volume: -26.2 dB
+[Parsed_volumedetect_0 @ 0x7fc884003140] max_volume: -4.2 dB

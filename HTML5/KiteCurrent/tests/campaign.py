@@ -27,7 +27,7 @@ with sync_playwright() as p:
     assert 'Crown' in pg.locator('#result-title').inner_text()
     calls=pg.evaluate('window.__calls')
     perf=[x[2] for x in calls if x[0]=='analytics' and x[1]=='performance_sample']
-    assert len(perf)>=10 and all(29000<=q['active_ms']<=32000 and q['game_version']=='0.9.1' and q['frame_count']>0 for q in perf)
+    assert len(perf)>=10 and all(29000<=q['active_ms']<=32000 and q['game_version']=='1.0.0' and q['frame_count']>0 for q in perf)
     assert len([x for x in calls if x[0]=='analytics' and x[1]=='progression_completed'])==6
     assert len([x for x in calls if x[0]=='analytics' and x[1]=='tutorial_completed'])==1
     print(f'Campaign actual browser wall flight time {active_total:.2f}s; {len(perf)} performance samples; average sample FPS {sum(q["fps_avg"] for q in perf)/len(perf):.1f}; minimum sample FPS {min(q["fps_avg"] for q in perf):.1f}',flush=True)

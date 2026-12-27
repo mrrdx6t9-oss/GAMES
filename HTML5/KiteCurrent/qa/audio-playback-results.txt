@@ -1,0 +1,1 @@
+Six real MP3s decoded; actual music time advances; pass/finish cues play, manual/host mute and pause, hidden-state freeze, failed ad pause, next-route restart and mute reload PASS. Route1 wall incl control tests 55.73s.

@@ -1,0 +1,6 @@
+1280x800 DPR 1: first hoop under 5s, controls, manual/host pause, audio state, help, restart and layout PASS
+320x568 DPR 2: first hoop under 5s, controls, manual/host pause, audio state, help, restart and layout PASS
+360x640 DPR 2: first hoop under 5s, controls, manual/host pause, audio state, help, restart and layout PASS
+740x360 DPR 1: first hoop under 5s, controls, manual/host pause, audio state, help, restart and layout PASS
+800x800 DPR 1: first hoop under 5s, controls, manual/host pause, audio state, help, restart and layout PASS
+1920x1080 DPR 1: first hoop under 5s, controls, manual/host pause, audio state, help, restart and layout PASS

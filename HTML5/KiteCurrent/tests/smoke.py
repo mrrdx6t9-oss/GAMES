@@ -5,7 +5,7 @@ with sync_playwright() as p:
     for w,h,touch,dpr in [(1280,800,False,1),(320,568,True,2),(360,640,True,2),(740,360,True,1),(800,800,False,1),(1920,1080,False,1)]:
         ctx,pg,errors=load(b,w,h,touch,dpr=dpr)
         check_layout(pg,w,h)
-        assert pg.evaluate("window.__calls.filter(x=>x[0]==='init')[0][1]")=='0.9.1'
+        assert pg.evaluate("window.__calls.filter(x=>x[0]==='init')[0][1]")=='1.0.0'
         assert pg.evaluate("window.__calls.filter(x=>x[0]==='get').length")==1
         assert pg.evaluate("window.__calls.filter(x=>x[0]==='message'&&x[1]==='game_ready').length")==1
         if touch:assert 'drag' in pg.locator('#start-hint').inner_text() and 'Up / Down' not in pg.locator('#start-hint').inner_text()

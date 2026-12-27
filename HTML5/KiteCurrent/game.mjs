@@ -65,8 +65,9 @@ export async function boot(sdk){
  const blocked=()=>userPaused||hostPaused||helpOpen||adBusy||document.hidden||transition;
  const active=()=>started&&!f.done&&!over&&!blocked();
  const notify=s=>{$('live').textContent=s};
- function audio(){sound.sync({allowed:hostAudio,muted,paused:blocked()||over||!started||f.done,activated});$('sound').setAttribute('aria-pressed',String(muted||!hostAudio));$('sound').setAttribute('aria-label',muted?'Unmute sound':'Mute sound');$('sound').title=hostAudio?(muted?'Unmute sound':'Mute sound'):'Sound muted by platform';$('sound').querySelector('.label').textContent=(muted||!hostAudio)?'×':'♪'}
+ function audio(){sound.sync({allowed:hostAudio,muted,paused:hostPaused||adBusy||document.hidden||transition,musicPaused:blocked()||over||!started||f.done,effectsPaused:userPaused||helpOpen,activated});$('sound').setAttribute('aria-pressed',String(muted||!hostAudio));$('sound').setAttribute('aria-label',muted?'Unmute sound':'Mute sound');$('sound').title=hostAudio?(muted?'Unmute sound':'Mute sound'):'Sound muted by platform';$('sound').querySelector('.label').textContent=(muted||!hostAudio)?'×':'♪'}
  function unlock(){activated=true;audio()}
+ function uiCue(){activated=true;audio();sound.play('ui')}
  function status(){
   $('route-index').textContent='Route '+String(index+1).padStart(2,'0')+' / 06';$('route-name').textContent=f.route.name;$('route-sub').textContent=f.route.sub;
   $('score').textContent=f.points.toLocaleString('en-US');$('combo').textContent=f.combo>1?f.combo+'-ring streak':started?'Ride the ribbon':'Ready to fly';
@@ -151,13 +152,13 @@ export async function boot(sdk){
   e.preventDefault();begin();pressed.add(e.key.toLowerCase());
  }
  window.addEventListener('keydown',key);window.addEventListener('keyup',e=>pressed.delete(e.key.toLowerCase()));
- $('pause').onclick=()=>{if(adBusy||hostPaused||over||transition)return;unlock();if(active())msg('level_paused');userPaused=true;syncPause();$('resume').focus({preventScroll:true})};
- $('resume').onclick=()=>{userPaused=false;syncPause();if(active())msg('level_resumed');sky.focus({preventScroll:true})};
+ $('pause').onclick=()=>{if(adBusy||hostPaused||over||transition)return;uiCue();if(active())msg('level_paused');userPaused=true;syncPause();$('resume').focus({preventScroll:true})};
+ $('resume').onclick=()=>{userPaused=false;syncPause();uiCue();if(active())msg('level_resumed');sky.focus({preventScroll:true})};
  $('retry-pause').onclick=()=>resetRoute();
- $('help').onclick=()=>{if(adBusy||hostPaused||transition||over)return;helpOpen=true;prev=0;perf.last=0;pressed.clear();$('help-layer').hidden=false;audio();$('help-ok').focus({preventScroll:true})};
- function closeHelp(){helpOpen=false;prev=0;perf.last=0;$('help-layer').hidden=true;audio();sky.focus({preventScroll:true})}
+ $('help').onclick=()=>{if(adBusy||hostPaused||transition||over)return;helpOpen=true;prev=0;perf.last=0;pressed.clear();$('help-layer').hidden=false;uiCue();$('help-ok').focus({preventScroll:true})};
+ function closeHelp(){helpOpen=false;prev=0;perf.last=0;$('help-layer').hidden=true;uiCue();sky.focus({preventScroll:true})}
  $('help-close').onclick=closeHelp;$('help-ok').onclick=closeHelp;
- $('sound').onclick=()=>{activated=true;muted=!muted;write();audio()};
+ $('sound').onclick=()=>{activated=true;muted=!muted;write();audio();if(!muted)sound.play('ui')};
  $('result-retry').onclick=()=>{if(!transition&&!hostPaused&&!adBusy)resetRoute()};
  $('result-next').onclick=async()=>{
   if(transition||hostPaused||adBusy)return;

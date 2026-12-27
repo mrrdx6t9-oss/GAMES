@@ -37,5 +37,5 @@ with sync_playwright() as p:
     assert pg.locator('#sound').get_attribute('aria-pressed')=='true'
     pg.reload();pg.wait_for_function("window.__calls.some(x=>x[0]==='message'&&x[1]==='game_ready')")
     assert pg.locator('#sound').get_attribute('aria-pressed')=='true'
-    print('Platform-muted startup and reload control state PASS (no audio clips in WIP).')
+    print('Platform-muted startup and reload control state PASS (control state).')
     b.close()

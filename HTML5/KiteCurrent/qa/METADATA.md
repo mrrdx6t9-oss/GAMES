@@ -11,4 +11,4 @@
 
 **Developer's note:** I wanted the sky to look like a hand-printed travel poster, so I drew the kite folds, woven hoops and layered horizon directly in the browser. I made the first route gentle and introduced shifting gusts and gold lanes as you progress. Can you earn all eighteen route medals in a single relay?
 
-Do not save or submit this form until audio is finished and the release checklist passes. Covers are from actual game sessions; they are not claim of publication or player data.
+Original score and instrument cues were added to v1.0.0; release checklist and platform gates remain pending. Do not publish before successful QA. Covers are from actual game sessions; they are not claim of publication or player data.

@@ -11,7 +11,7 @@ with sync_playwright() as p:
         pg.wait_for_function("window.__calls.some(x=>x[0]==='analytics'&&x[1]==='performance_sample')",timeout=5000)
         sample=pg.evaluate("window.__calls.find(x=>x[0]==='analytics'&&x[1]==='performance_sample')[2]")
         required={'target_fps','window_ms','active_ms','frame_count','fps_avg','fps_p10','frame_time_p50_ms','frame_time_p95_ms','frame_time_p99_ms','frame_time_max_ms','frames_over_50ms','frames_over_100ms','frames_over_250ms','frames_over_500ms','frames_over_1000ms','game_version'}
-        assert required<=sample.keys() and 29000<=sample['active_ms']<=32000 and sample['game_version']=='0.9.1'
+        assert required<=sample.keys() and 29000<=sample['active_ms']<=32000 and sample['game_version']=='1.0.0'
         assert pg.locator('#pass-count').inner_text().startswith('9 /')
         backing=pg.evaluate("document.querySelector('#sky').width*document.querySelector('#sky').height")
         assert not errors,errors

@@ -1,0 +1,3 @@
+320x568: all 6 route names/cards fit, no header or progress overflow.
+740x360: all 6 route names/cards fit, no header or progress overflow.
+Keyboard-only launch and 2 hoops using Enter / ArrowUp PASS.

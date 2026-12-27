@@ -1,5 +1,5 @@
 // Original flight rules. All flight coordinates are normalized to the field.
-export const VERSION='0.9.1';
+export const VERSION='1.0.0';
 export const ROUTES=[
  {name:'Amber Reach',sub:'Learn the lift',palette:['#f2cd91','#e58478','#5d9b91','#345966','#183843'],wind:0.018,ap:.123,goal:8,count:15,gap:3.64,pattern:0},
  {name:'Saffron Shoals',sub:'Choose the golden lanes',palette:['#ffcb81','#f5a568','#a18073','#676a6d','#384e58'],wind:.035,ap:.112,goal:9,count:15,gap:3.65,pattern:1},
