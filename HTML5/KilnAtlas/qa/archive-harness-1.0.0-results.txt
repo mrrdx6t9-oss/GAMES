@@ -1,0 +1,2 @@
+Fresh QA Tool sensors retrieved: 6581
+BLOCKED (not a game failure or certification): Error Page.goto: net::ERR_EMPTY_RESPONSE at https://developer.playgama.com/qa-tool/cmy8veh230ymcl40hnbffngr7?mode=agent

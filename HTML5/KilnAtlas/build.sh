@@ -8,7 +8,7 @@ if [ -d assets ]; then cp -R assets dist/; fi
 python - <<'PY'
 from pathlib import Path
 import zipfile
-out=Path('kiln-atlas-0.9.0-wip.zip')
+out=Path('kiln-atlas-1.0.0-candidate.zip')
 with zipfile.ZipFile(out,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
     for p in sorted(Path('dist').rglob('*')):
         if p.is_file():

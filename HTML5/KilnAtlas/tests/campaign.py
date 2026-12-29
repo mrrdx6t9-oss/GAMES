@@ -25,7 +25,7 @@ with sync_playwright() as pw:
  assert len([x for x in calls if x[0]=='analytics' and x[1]=='tutorial_completed'])==1
  assert len([x for x in calls if x[0]=='analytics' and x[1]=='atlas_completed'])==1
  if DELAY>1:
-  assert len(perf)>=max(1,int(active//30)-1) and all(x['frame_count']>0 and 29000<=x['active_ms']<=32000 and x['game_version']=='0.9.0' for x in perf),len(perf)
+  assert len(perf)>=max(1,int(active//30)-1) and all(x['frame_count']>0 and 29000<=x['active_ms']<=32000 and x['game_version']=='1.0.0' for x in perf),len(perf)
   print(f'Active-visible performance samples (mock): {len(perf)}, average FPS {sum(x["fps_avg"] for x in perf)/len(perf):.1f}; min avg {min(x["fps_avg"] for x in perf):.1f}',flush=True)
  pg.wait_for_function("window.__calls.filter(x=>x[0]==='set'&&x[1][0]==='kiln_atlas_progress').length>=6")
  pg.reload();pg.wait_for_function("window.__calls.some(x=>x[0]==='message'&&x[1]==='game_ready')");assert pg.locator('#result-layer').is_visible();assert 'Atlas' in pg.locator('#result-title').inner_text()

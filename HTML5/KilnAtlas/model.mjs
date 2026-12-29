@@ -1,4 +1,4 @@
-export const VERSION='0.9.0';
+export const VERSION='1.0.0';
 export const ORDERS=[
  {name:'Amber Margins',note:'Restore a miniature compass rose',n:3,seed:7851,turns:4,theme:'amber',design:[0,5,2,7,12,4,1,6,3]},
  {name:'Tidal Ornament',note:'Rejoin the tide-blue borders',n:3,seed:91223,turns:6,theme:'teal',design:[8,1,10,5,16,7,9,3,11]},

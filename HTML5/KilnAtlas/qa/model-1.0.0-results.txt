@@ -1,0 +1,15 @@
+✔ all six original commissions deterministic, distinct and unsolved (3.362197ms)
+✔ clockwise rotates positions AND all four directional reliefs, inverse restores (0.474379ms)
+✔ every commissioned puzzle solves using a legitimate reversible path through actual rules (0.583835ms)
+✔ arbitrary turns are reversible, undo preserves path and guides remain valid (1.112747ms)
+✔ all 6 tile types preserve material and support four orientations (2.663352ms)
+✔ progress safe decode, valid best turns, no downgrade on replay (1.346572ms)
+✔ no illegal press or undo after completion, and no automatic solved state (0.138641ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 206.787055

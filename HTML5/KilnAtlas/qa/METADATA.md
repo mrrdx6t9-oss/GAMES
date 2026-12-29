@@ -10,6 +10,8 @@
 
 **Language:** English (fallback for unsupported languages). **Orientation:** responsive portrait, square and landscape. **Controls:** mouse, keyboard, touch. **Content:** all-ages, nonviolent puzzle. **Monetization:** Bridge interstitials at optional between-commission transitions; no purchases, external links, or rewarded requirement.
 
-**Provenance:** Original programmatic CSS relief artwork, level designs and code; official vendored Bridge SDK, licenses shipped. No background music or effects in WIP; do not submit as ready. See CREDITS.txt.
+**Provenance:** Original programmatic CSS relief artwork, level designs and code; official vendored Bridge SDK, licenses shipped. Original background music and four sampled-instrument interface/action cues, compressed MP3, added to v1.0.0; final gates pending. See CREDITS.txt.
 
 **Covers:** actual gameplay screenshots in promo/ (square 800×800, portrait 1080×1920, landscape 1920×1080). Check current platform dimensions before submission.
+
+**29 Dec form saved:** category puzzle, JS, English, desktop/iOS/Android, horizontal and vertical; single player, no leaderboard/social. No catalog submission. Developer story: I wanted each puzzle to feel like restoring a real enamel tile, so I drew six directional relief motifs and made the brass press rotate the designs along with the tiles. The first commission teaches a single reversible move and the later ones require careful planning. Can you restore the entire atlas with fewer turns?

@@ -1,0 +1,7 @@
+Commission 1: 4 valid quarter-turns, exact blueprint restored. Active puzzle wall 2.13s.
+Commission 2: 6 valid quarter-turns, exact blueprint restored. Active puzzle wall 6.87s.
+Commission 3: 8 valid quarter-turns, exact blueprint restored. Active puzzle wall 3.52s.
+Commission 4: 10 valid quarter-turns, exact blueprint restored. Active puzzle wall 3.56s.
+Commission 5: 12 valid quarter-turns, exact blueprint restored. Active puzzle wall 3.59s.
+Commission 6: 16 valid quarter-turns, exact blueprint restored. Active puzzle wall 5.26s.
+Full 6-commission real-input campaign: 24.93s across active order windows excluding ads/results; all restored, pause/ad closed&failed, save/reload/restart, bounded telemetry PASS.

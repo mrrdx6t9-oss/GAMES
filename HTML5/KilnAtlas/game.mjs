@@ -76,7 +76,7 @@ export async function boot(sdk){
   return saveQueue
  };
  function syncAudio(){
-  sound.sync({allowed:hostAudio,muted,paused:blocked()||!started,activated});
+  sound.sync({allowed:hostAudio,muted,paused:userPaused||hostPaused||hidden||help||preview||adPending||!ready,musicPaused:!started||result,activated});
   $('sound').setAttribute('aria-pressed',String(muted||!hostAudio));$('sound').setAttribute('aria-label',muted?'Unmute sound':'Mute sound');
   $('sound').title=!hostAudio?'Sound muted by platform':muted?'Unmute sound':'Mute sound';
  }
@@ -166,8 +166,8 @@ export async function boot(sdk){
   const data={step_id:'commission_'+(index+1),step_index:index+1,board_size:p.order.n,assisted:usedHints,moves_band:p.turns<=p.order.turns?'at_or_below_scramble':p.turns<=p.order.turns*2?'within_double':'above_double'};
   telemetry.send('progression_completed',data);sdk?.platform?.sendMessage('level_completed',{level:String(index+1)});
   if(index===5)telemetry.send('atlas_completed',{step_id:'atlas',step_index:6});
-  persist(['kiln_atlas_progress'],[JSON.stringify(progress)]);sound.play('finish');
-  showResult();syncPause();$('next').focus()
+  persist(['kiln_atlas_progress'],[JSON.stringify(progress)]);
+  showResult();syncPause();sound.play('finish');$('next').focus()
  }
  function showResult(){
   const final=index===5;
@@ -182,7 +182,7 @@ export async function boot(sdk){
   if(started&&!result&&!p.solved)telemetry.send('progression_failed',{step_id:'commission_'+(index+1),step_index:index+1,reason});
  }
  function loadOrder(i){
-  index=i;p=newPuzzle(i);selected=nextTrace(p)||{row:0,col:0,dir:1};suggestion=i===0&&!firstAction?nextTrace(p):null;
+  sound.stopEffects();index=i;p=newPuzzle(i);selected=nextTrace(p)||{row:0,col:0,dir:1};suggestion=i===0&&!firstAction?nextTrace(p):null;
   result=false;started=false;userPaused=false;help=false;preview=false;
   $('instruction').textContent=suggestion?'Start with the highlighted turn.':'Select a brass rivet, then turn the press.';
   $('feedback').textContent='Restore the pattern.';paintBoard(true);
@@ -236,6 +236,7 @@ export async function boot(sdk){
  $('goal-open').onclick=()=>{if(blocked())return;dialogFocus=document.activeElement;preview=true;paintTiles($('blueprint-large'),p.order.target,p.order.n,null);syncPause();$('blueprint-close').focus()};
  $('blueprint-close').onclick=()=>{preview=false;syncPause();dialogFocus?.focus?.()};
  $('next').onclick=continueOrder;$('replay').onclick=()=>{if(hostPaused||hidden||adPending)return;loadOrder(index);$('turn-right').focus()};
+ if(mobile){$('turn-left').title='Turn left';$('turn-right').title='Turn right';$('undo').title='Undo'}
  $('key-help').textContent=mobile?'Tap a rivet and use the large turn buttons.':'Arrow keys select a rivet; Q turns left, E turns right, U undoes.';
  const tick=t=>{telemetry.tick(t,active());requestAnimationFrame(tick)};
  if(result){p.board=p.order.target.slice();p.solved=true;showResult()}else if(index===0){suggestion=nextTrace(p);$('instruction').textContent='Start with the highlighted turn.'}

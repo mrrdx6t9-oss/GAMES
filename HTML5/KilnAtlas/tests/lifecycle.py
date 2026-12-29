@@ -32,5 +32,5 @@ with sync_playwright() as pw:
  # Platform-muted startup/reload.
  c,pg,errs=load(b,800,800,muted_host=True);assert pg.locator('#sound').get_attribute('aria-pressed')=='true'
  pg.reload();pg.wait_for_function("window.__calls.some(x=>x[0]==='message'&&x[1]==='game_ready')");assert pg.locator('#sound').get_attribute('aria-pressed')=='true';assert not errs,errs;c.close()
- print('Long press, touch, full target inspect/close, hidden freeze/resume, rotation preserves board, restart, keyboard-only first commission, platform mute startup/reload PASS. Actual audio absent.')
+ print('Long press, touch, full target inspect/close, hidden freeze/resume, rotation preserves board, restart, keyboard-only first commission, platform mute startup/reload PASS. See separate measured audio playback test.')
  b.close()

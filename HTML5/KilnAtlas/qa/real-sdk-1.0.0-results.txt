@@ -1,0 +1,1 @@
+Unmodified local Bridge SDK 2.5.3 startup and first real turn with all non-local requests denied PASS. Build version assignment checked before initialization.
