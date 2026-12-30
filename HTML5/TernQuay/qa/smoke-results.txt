@@ -1,0 +1,6 @@
+1280x800 DPR 1: ready 0.46s, first dispatch, layout, help, pause, host pause, mute reload PASS
+320x568 DPR 2: ready 0.31s, first dispatch, layout, help, pause, host pause, mute reload PASS
+360x640 DPR 3: ready 0.52s, first dispatch, layout, help, pause, host pause, mute reload PASS
+740x360 DPR 1: ready 0.47s, first dispatch, layout, help, pause, host pause, mute reload PASS
+800x800 DPR 1: ready 0.41s, first dispatch, layout, help, pause, host pause, mute reload PASS
+1920x1080 DPR 2: ready 1.04s, first dispatch, layout, help, pause, host pause, mute reload PASS

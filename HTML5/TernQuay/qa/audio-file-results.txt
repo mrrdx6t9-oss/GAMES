@@ -1,0 +1,20 @@
+assets/audio/complete.mp3
+2.194286
+[Parsed_volumedetect_0 @ 0x7fc5a0003140] mean_volume: -19.6 dB
+[Parsed_volumedetect_0 @ 0x7fc5a0003140] max_volume: -6.1 dB
+assets/audio/dispatch.mp3
+0.653061
+[Parsed_volumedetect_0 @ 0x7fcba0003140] mean_volume: -25.0 dB
+[Parsed_volumedetect_0 @ 0x7fcba0003140] max_volume: -6.2 dB
+assets/audio/music.mp3
+37.355102
+[Parsed_volumedetect_0 @ 0x7ff500003140] mean_volume: -23.1 dB
+[Parsed_volumedetect_0 @ 0x7ff500003140] max_volume: -9.9 dB
+assets/audio/secured.mp3
+0.966531
+[Parsed_volumedetect_0 @ 0x7f3934003140] mean_volume: -21.2 dB
+[Parsed_volumedetect_0 @ 0x7f3934003140] max_volume: -7.3 dB
+assets/audio/ui.mp3
+0.444082
+[Parsed_volumedetect_0 @ 0x7f4fb0003140] mean_volume: -32.7 dB
+[Parsed_volumedetect_0 @ 0x7f4fb0003140] max_volume: -10.7 dB

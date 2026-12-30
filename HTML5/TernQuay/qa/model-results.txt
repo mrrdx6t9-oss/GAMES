@@ -1,0 +1,15 @@
+✔ six deterministic manifest sets, three visible, distinct increasing sizes (3.662662ms)
+✔ load cap, fuel, ETA, turn and return availability are enforced (0.869869ms)
+✔ invalid actions never mutate state (0.504956ms)
+✔ partial cargo stays pending and contract secured only after all units assigned (0.539338ms)
+✔ deadline expires and replenishes queue; waiting unwinds all stages without softlock (0.488961ms)
+✔ all six are solvable by a simple legal dispatch heuristic (1.53069ms)
+✔ save validates bounded progress and best score; replay cannot downgrade (1.08848ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 302.429148

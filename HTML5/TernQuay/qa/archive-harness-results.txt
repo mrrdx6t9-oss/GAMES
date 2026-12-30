@@ -1,0 +1,5 @@
+Fresh audio sensor fetched: 6581
+QA Tool blocked: Page.goto: net::ERR_EMPTY_RESPONSE at https://developer.playgama.com/qa-tool/cmyab12u61lprj80hxbo6l9ev?mode=agent
+Call log:
+  - navigating to "https://developer.playgama.com/qa-tool/cmyab12u61lprj80hxbo6l9ev?mode=agent", waiting until "domcontentloaded"
+

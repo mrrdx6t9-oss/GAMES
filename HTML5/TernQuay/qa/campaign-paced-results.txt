@@ -1,0 +1,8 @@
+Shift 1: 6 decisions, 6 secured, fuel 7, score 621, active 31.83s
+Shift 2: 8 decisions, 7 secured, fuel 10, score 730, active 41.65s
+Shift 3: 13 decisions, 7 secured, fuel 4, score 697, active 72.59s
+Shift 4: 13 decisions, 9 secured, fuel 6, score 918, active 72.80s
+Shift 5: 13 decisions, 10 secured, fuel 1, score 1003, active 72.59s
+Shift 6: 11 decisions, 10 secured, fuel 15, score 1030, active 60.81s
+Samples (mock) 11; mean FPS 52.2; min avg 48.5
+Full campaign: 64 decisions (56 dispatches), 352.27s active puzzle windows excluding ads/results, all six shifts, checkpoint/reload/restart, bounded mock telemetry and ad close/fail PASS.
