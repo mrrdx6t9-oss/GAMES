@@ -1,0 +1,6 @@
+1280x800 DPR 1: ready 0.69s, first lock 0.18s, layout/help/pause/host pause/mute reload PASS
+320x568 DPR 2: ready 0.26s, first lock 0.26s, layout/help/pause/host pause/mute reload PASS
+360x640 DPR 3: ready 0.42s, first lock 0.10s, layout/help/pause/host pause/mute reload PASS
+740x360 DPR 1: ready 0.20s, first lock 0.10s, layout/help/pause/host pause/mute reload PASS
+800x800 DPR 1: ready 0.30s, first lock 0.06s, layout/help/pause/host pause/mute reload PASS
+1920x1080 DPR 2: ready 0.46s, first lock 0.36s, layout/help/pause/host pause/mute reload PASS

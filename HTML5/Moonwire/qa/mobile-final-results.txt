@@ -1,0 +1,1 @@
+360x640 DPR2 touch: final station 15/15, 41.43s, ready 0.67s; 1 mock performance window(s), 57.7 FPS mean; failed post-level ad, checkpoint reload, final-station replay PASS.

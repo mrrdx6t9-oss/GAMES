@@ -1,0 +1,16 @@
+Exact center-hit phase time (model): 310142.83 ms
+✔ 6 distinctive stations, 15 deterministic packets each (2.236961ms)
+✔ circular distance wraps both directions (0.239103ms)
+✔ first action is forgiving, wrong channel and missed phase do not consume packet (0.447678ms)
+✔ perfect versus good feedback and combo, never consumes invalid input (0.15846ms)
+✔ all 90 targets solvable through real directional phase movement (1.354814ms)
+✔ reverse sweep and phase elapsed, done freezes (0.148706ms)
+✔ save validation, checkpoint, record cannot downgrade (0.381398ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 147.751976

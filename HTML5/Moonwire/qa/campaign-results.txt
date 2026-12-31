@@ -1,0 +1,8 @@
+Station 1: 15 signals, score 1760, active 47.46s
+Station 2: 15 signals, score 1554, active 46.18s
+Station 3: 15 signals, score 1710, active 46.20s
+Station 4: 15 signals, score 1554, active 44.79s
+Station 5: 15 signals, score 1710, active 43.88s
+Station 6: 15 signals, score 1554, active 39.87s
+Mock samples 8; mean FPS 57.2; minimum window average 55.4
+Complete actual input campaign: 90/90 locks, 268.38s active windows, three deliberate misses recovered, SDK close/fail, checkpoint/reload/restart and mock bounded telemetry PASS.
