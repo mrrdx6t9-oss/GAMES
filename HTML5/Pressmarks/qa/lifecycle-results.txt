@@ -1,0 +1,2 @@
+PASS SDK version before init, exact loading/ready signals, batched get, actual audio playback, user/host audio & pause, hint/undo/wrong recovery, restart, checkpoint reload, ad failed resume; no page errors
+PASS bundled real Bridge standalone init + first word (external requests blocked; not production host)

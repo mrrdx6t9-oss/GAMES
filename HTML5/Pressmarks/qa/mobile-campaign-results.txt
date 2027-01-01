@@ -1,0 +1,3 @@
+PASS 360x640 touch all 36 words, every clue layout and natural ad close/failure; no page errors
+PASS 320x568 touch all 36 words, every clue layout and natural ad close/failure; no page errors
+PASS 844x390 touch all 36 words, every clue layout and natural ad close/failure; no page errors

@@ -1,0 +1,6 @@
+1440x900 touch=False DPR=1 ready=0.244s first word input=0.045s
+960x540 touch=False DPR=2 ready=0.226s first word input=0.110s
+800x800 touch=False DPR=1 ready=0.351s first word input=0.059s
+390x844 touch=True DPR=2 ready=0.290s first word input=0.349s
+320x568 touch=True DPR=2 ready=0.307s first word input=0.240s
+844x390 touch=True DPR=2 ready=0.228s first word input=0.239s

@@ -1,0 +1,15 @@
+✔ six original editions with 36 unique answers and clues (2.7445ms)
+✔ every rack across 20 variants contains solution and legal anchor (39.827599ms)
+✔ cannot use fixed slot or reuse rack piece (0.626079ms)
+✔ wrong letter and hint clear incorrect suffix and recover repeated letters (2.664729ms)
+✔ removing an interior letter fills its specific first gap (0.213433ms)
+✔ invalid saved state bounded; best improvements not overwritten (0.727182ms)
+✔ progressive challenge has decoys and anchor shifts (0.16545ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 408.714793

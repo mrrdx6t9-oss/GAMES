@@ -1,0 +1,8 @@
+Completed edition 1: 58.49s accumulated controlled visible interaction windows
+Completed edition 2: 117.47s accumulated controlled visible interaction windows
+Completed edition 3: 176.32s accumulated controlled visible interaction windows
+Completed edition 4: 236.22s accumulated controlled visible interaction windows
+Completed edition 5: 295.07s accumulated controlled visible interaction windows
+Completed edition 6: 353.79s accumulated controlled visible interaction windows
+PASS 36/36 keyboard clues, 6 clean editions, controlled active windows 353.79s, 11 bounded performance samples, 3 natural mocked breaks incl fail, no page errors
+PASS instant replay after campaign

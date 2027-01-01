@@ -1,0 +1,4 @@
+PASS 320x568 touch edition 4, six words including WATERFALL (9 letters), result/continue
+PASS 320x568 touch edition 6, six words including TWILIGHT (8 letters), result/continue
+PASS 844x390 touch edition 4, six words including WATERFALL (9 letters), result/continue
+PASS 844x390 touch edition 6, six words including TWILIGHT (8 letters), result/continue

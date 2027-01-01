@@ -1,0 +1,2 @@
+PASS host-muted startup, simulated rotation both directions preserving in-progress word, visibility handler stops media/input, user-select none
+PASS unsupported Bridge language uses English fallback; unsupported ad advances without interruption
